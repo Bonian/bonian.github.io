@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.bonian.bombo",
+    "sha256_cert_fingerprints": ["42:C2:9B:E3:F6:15:BA:19:4F:22:6B:D1:16:55:60:F5:94:D8:80:8F:9A:23:22:A7:95:6A:60:86:73:B7:F4:6A"]
+  }
+}]
